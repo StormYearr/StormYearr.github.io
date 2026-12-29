@@ -8,12 +8,9 @@ import {
   html,
   css,
   reactjs,
-  redux,
   tailwind,
   nodejs,
-  mongodb,
   git,
-  figma,
   docker,
   meta,
   starbucks,
@@ -22,7 +19,6 @@ import {
   carrent,
   jobit,
   tripguide,
-  threejs,
 } from "../assets";
 
 export const navLinks = [
@@ -32,7 +28,11 @@ export const navLinks = [
   },
   {
     id: "work",
-    title: "Work",
+    title: "Experience",
+  },
+  {
+    id: "projects",
+    title: "Projects",
   },
   {
     id: "contact",
@@ -42,20 +42,20 @@ export const navLinks = [
 
 const services = [
   {
-    title: "Web Developer",
+    title: "Machine Learning & Deep Learning",
     icon: web,
   },
   {
-    title: "React Native Developer",
+    title: "Computer Vision & AI",
+    icon: creator,
+  },
+  {
+    title: "Computer Networks & Cybersecurity",
     icon: mobile,
   },
   {
-    title: "Backend Developer",
+    title: "Backend & Systems Architecture",
     icon: backend,
-  },
-  {
-    title: "Content Creator",
-    icon: creator,
   },
 ];
 
@@ -81,10 +81,6 @@ const technologies = [
     icon: reactjs,
   },
   {
-    name: "Redux Toolkit",
-    icon: redux,
-  },
-  {
     name: "Tailwind CSS",
     icon: tailwind,
   },
@@ -93,78 +89,57 @@ const technologies = [
     icon: nodejs,
   },
   {
-    name: "MongoDB",
-    icon: mongodb,
-  },
-  {
-    name: "Three JS",
-    icon: threejs,
-  },
-  {
-    name: "git",
+    name: "Git",
     icon: git,
   },
   {
-    name: "figma",
-    icon: figma,
-  },
-  {
-    name: "docker",
+    name: "Docker",
     icon: docker,
   },
 ];
 
 const experiences = [
   {
-    title: "React.js Developer",
-    company_name: "Starbucks",
+    title: "Teaching Assistant — Theory of Languages and Automata",
+    company_name: "Isfahan University of Technology (Dr. Deldar)",
     icon: starbucks,
-    iconBg: "#383E56",
-    date: "March 2020 - April 2021",
+    iconBg: "#151030",
+    date: "Spring 2026",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Answering students' questions and providing academic guidance.",
+      "Designing assignments and educational exercises to strengthen students' understanding of course concepts.",
     ],
   },
   {
-    title: "React Native Developer",
-    company_name: "Tesla",
+    title: "Teaching Assistant — Database Systems",
+    company_name: "Isfahan University of Technology (Dr. Khalili)",
     icon: tesla,
-    iconBg: "#E6DEDD",
-    date: "Jan 2021 - Feb 2022",
+    iconBg: "#100d25",
+    date: "Spring 2026",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Holding interactive question and answer sessions to consolidate students' learning.",
+      "Designing and defining the final course project.",
     ],
   },
   {
-    title: "Web Developer",
-    company_name: "Shopify",
+    title: "Volunteer Back-End Developer",
+    company_name: "Isfahan University of Technology",
     icon: shopify,
-    iconBg: "#383E56",
-    date: "Jan 2022 - Jan 2023",
+    iconBg: "#151030",
+    date: "2024",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Assisted in the development and maintenance of back-end systems for the university website.",
     ],
   },
   {
-    title: "Full stack Developer",
-    company_name: "Meta",
+    title: "Head Organizer — Freshman Welcome Ceremony",
+    company_name: "Isfahan University of Technology",
     icon: meta,
-    iconBg: "#E6DEDD",
-    date: "Jan 2023 - Present",
+    iconBg: "#100d25",
+    date: "2024",
     points: [
-      "Developing and maintaining web applications using React.js and other related technologies.",
-      "Collaborating with cross-functional teams including designers, product managers, and other developers to create high-quality products.",
-      "Implementing responsive design and ensuring cross-browser compatibility.",
-      "Participating in code reviews and providing constructive feedback to other developers.",
+      "Led the planning and coordination of the orientation ceremony for the 2024 incoming class.",
+      "Managed event operations and entertainment activities, including live music performances, fireworks, and interactive games.",
     ],
   },
 ];
@@ -172,93 +147,135 @@ const experiences = [
 const testimonials = [
   {
     testimonial:
-      "I thought it was impossible to make a website as beautiful as our product, but Rick proved me wrong.",
-    name: "Sara Lee",
-    designation: "CFO",
-    company: "Acme Co",
-    image: "https://randomuser.me/api/portraits/women/4.jpg",
+      "Ranked among the top participants in the core AI tech stack phase, successfully advancing to the specialized Computer Vision stage.",
+    name: "Top Participant — AI Tech Stack",
+    designation: "Competitive AI Program",
+    company: "2025",
+    image: carrent,
   },
   {
     testimonial:
-      "I've never met a web developer who truly cares about their clients' success like Rick does.",
-    name: "Chris Brown",
-    designation: "COO",
-    company: "DEF Corp",
-    image: "https://randomuser.me/api/portraits/men/5.jpg",
+      "Successfully solved advanced challenges in the Capture The Flag (CTF) cybersecurity event hosted at Isfahan University of Technology.",
+    name: "3rd Place — University CTF",
+    designation: "Cybersecurity Competition",
+    company: "2024",
+    image: jobit,
   },
   {
     testimonial:
-      "After Rick optimized our website, our traffic increased by 50%. We can't thank them enough!",
-    name: "Lisa Wang",
-    designation: "CTO",
-    company: "456 Enterprises",
-    image: "https://randomuser.me/api/portraits/women/6.jpg",
+      "Led the planning, operations, and coordination of the orientation ceremony for the 2024 incoming class at IUT.",
+    name: "Head Organizer — Welcome Ceremony",
+    designation: "Volunteer Leadership",
+    company: "2024",
+    image: tripguide,
   },
 ];
 
 const projects = [
   {
-    name: "Car Rent",
+    name: "Image Anomaly Detection (U-Net)",
     description:
-      "Web-based platform that allows users to search, book, and manage car rentals from various providers, providing a convenient and efficient solution for transportation needs.",
+      "Built an anomaly detection model using a U-Net backbone with skip connections for feature reconstruction. Trained on the MVTec AD dataset with analysis of training/validation loss and AUC metrics.",
     tags: [
       {
-        name: "react",
+        name: "pytorch",
         color: "blue-text-gradient",
       },
       {
-        name: "mongodb",
+        name: "u-net",
         color: "green-text-gradient",
       },
       {
-        name: "tailwind",
+        name: "computer-vision",
         color: "pink-text-gradient",
       },
     ],
     image: carrent,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/StormYearr",
   },
   {
-    name: "Job IT",
+    name: "Cloud Security Posture Management",
     description:
-      "Web application that enables users to search for job openings, view estimated salary ranges for positions, and locate available jobs based on their current location.",
+      "Developed the conceptual system design and Software Requirements Specification (SRS) for a cloud risk management SaaS platform with comprehensive UML diagrams (Use Case, Activity, Class, Sequence).",
     tags: [
       {
-        name: "react",
+        name: "cloud-security",
         color: "blue-text-gradient",
       },
       {
-        name: "restapi",
+        name: "srs",
         color: "green-text-gradient",
       },
       {
-        name: "scss",
+        name: "uml",
         color: "pink-text-gradient",
       },
     ],
     image: jobit,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/StormYearr",
   },
   {
-    name: "Trip Guide",
+    name: "Cybersecurity & Ethical Hacking Lab",
     description:
-      "A comprehensive travel booking platform that allows users to book flights, hotels, and rental cars, and offers curated recommendations for popular destinations.",
+      "Completed sandbox labs using Nmap, Wireshark, Burp Suite, and SQLmap to study OWASP Top 10 vulnerabilities, network scanning, privilege escalation, and network hardening.",
     tags: [
       {
-        name: "nextjs",
+        name: "owasp",
         color: "blue-text-gradient",
       },
       {
-        name: "supabase",
+        name: "wireshark",
         color: "green-text-gradient",
       },
       {
-        name: "css",
+        name: "burpsuite",
         color: "pink-text-gradient",
       },
     ],
     image: tripguide,
-    source_code_link: "https://github.com/",
+    source_code_link: "https://github.com/StormYearr",
+  },
+  {
+    name: "Ultrasonic Car Parking Assist",
+    description:
+      "Implemented a real-time parking assistant on an STM32F103C8T6 microcontroller using FreeRTOS tasks and message queues, HC-SR04 sensor, timer interrupts, and Proteus simulation.",
+    tags: [
+      {
+        name: "stm32",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "freertos",
+        color: "green-text-gradient",
+      },
+      {
+        name: "embedded-c",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: carrent,
+    source_code_link: "https://github.com/StormYearr",
+  },
+  {
+    name: "RISC-V Computer Simulation",
+    description:
+      "Co-developed a RISC-V computer simulation platform using C++ and the Qt framework, featuring an assembler to translate code into binary and a GUI showing live register states.",
+    tags: [
+      {
+        name: "c++",
+        color: "blue-text-gradient",
+      },
+      {
+        name: "qt",
+        color: "green-text-gradient",
+      },
+      {
+        name: "risc-v",
+        color: "pink-text-gradient",
+      },
+    ],
+    image: jobit,
+    source_code_link: "https://github.com/StormYearr",
   },
 ];
 

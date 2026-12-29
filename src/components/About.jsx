@@ -23,7 +23,7 @@ const ServiceCard = ({ index, title, icon }) => (
       >
         <img
           src={icon}
-          alt='web-development'
+          alt={title}
           className='w-16 h-16 object-contain'
         />
 
@@ -39,7 +39,7 @@ const About = () => {
   return (
     <>
       <motion.div variants={textVariant()}>
-        <p className={styles.sectionSubText}>Introduction</p>
+        <p className={styles.sectionSubText}>Academic Profile</p>
         <h2 className={styles.sectionHeadText}>Overview.</h2>
       </motion.div>
 
@@ -47,11 +47,12 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in TypeScript and
-        JavaScript, and expertise in frameworks like React, Node.js, and
-        Three.js. I'm a quick learner and collaborate closely with clients to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+        I am a senior B.Sc. student in Electrical and Computer Engineering at
+        Isfahan University of Technology (GPA: 18.05/20). My research interests
+        focus on Deep Learning, Computer Vision, and Cybersecurity. With a
+        strong foundation in machine learning, secure computing, and systems
+        architecture, I aim to pursue a research-based Master&apos;s degree to
+        contribute to impactful, real-world computational solutions.
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>
