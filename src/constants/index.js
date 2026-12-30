@@ -19,6 +19,8 @@ import {
   carrent,
   jobit,
   tripguide,
+  brain,
+  risk,
 } from "../assets";
 
 export const navLinks = [
@@ -190,7 +192,7 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: carrent,
+    image: brain,
     source_code_link: "https://github.com/StormYearr",
   },
   {
@@ -274,7 +276,7 @@ const projects = [
         color: "pink-text-gradient",
       },
     ],
-    image: jobit,
+    image: risk,
     source_code_link: "https://github.com/StormYearr",
   },
 ];

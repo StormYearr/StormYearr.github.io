@@ -19,17 +19,21 @@ const ExperienceCard = ({ experience }) => {
         background: "#1d1836",
         color: "#fff",
       }}
-      contentArrowStyle={{ borderRight: "7px solid  #232631" }}
+      contentArrowStyle={{ borderRight: "7px solid #232631" }}
       date={experience.date}
-      iconStyle={{ background: experience.iconBg }}
+      iconStyle={{
+        background: "#1d1836",
+        boxShadow:
+          "0 0 0 2px rgba(145, 94, 255, 0.4), 0 0 18px rgba(145, 94, 255, 0.25)",
+      }}
       icon={
-        <div className='flex justify-center items-center w-full h-full'>
-          <img
-            src={experience.icon}
-            alt={experience.company_name}
-            className='w-[60%] h-[60%] object-contain'
-          />
-        </div>
+        <div
+          className='w-full h-full rounded-full'
+          style={{
+            background:
+              "radial-gradient(circle, rgba(145, 94, 255, 0.9) 0%, rgba(145, 94, 255, 0.35) 38%, rgba(29, 24, 54, 0) 72%)",
+          }}
+        />
       }
     >
       <div>
@@ -64,7 +68,7 @@ const Experience = () => {
           What I have done so far
         </p>
         <h2 className={`${styles.sectionHeadText} text-center`}>
-          Work Experience.
+          Experience.
         </h2>
       </motion.div>
 
