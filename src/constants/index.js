@@ -134,6 +134,17 @@ const experiences = [
     ],
   },
   {
+    title: "3rd Place — University Capture The Flag (CTF)",
+    company_name: "Isfahan University of Technology",
+    icon: meta,
+    iconBg: "#151030",
+    date: "2024",
+    points: [
+      "Achieved 3rd place in the university-wide cybersecurity CTF competition.",
+      "Successfully solved advanced challenges in network security, cryptography, and exploitation.",
+    ],
+  },
+  {
     title: "Head Organizer — Freshman Welcome Ceremony",
     company_name: "Isfahan University of Technology",
     icon: meta,
