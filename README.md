@@ -1,16 +1,43 @@
-# React + Vite
+# Nazanin Ahmadi | 3D Portfolio Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A personal 3D portfolio website showcasing my work, experience, and skills in **Artificial Intelligence**, **Deep Learning**, and **Cybersecurity**. Built with React, Vite, Three.js, Tailwind CSS, and Framer Motion.
 
-Currently, two official plugins are available:
+**Live Demo:** [https://stormyearr.github.io/](https://stormyearr.github.io/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Interactive 3D Graphics:** Powered by Three.js (`@react-three/fiber` & `@react-three/drei`) with a fixed, ambient starfield background.
+- **Smooth Animations:** Fluid scroll reveals, transitions, and a floating scroll-to-top button using Framer Motion.
+- **Responsive Design:** Styled with Tailwind CSS for a consistent, dark-mode experience across desktop and mobile devices.
+- **Project & Experience Showcase:** Clean timeline and cards highlighting academic work, research, and engineering projects.
+- **Contact Form:** Integrated with EmailJS for direct communication.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+
+- **Frontend:** React 19, Vite
+- **3D & Graphics:** Three.js, `@react-three/fiber`, `@react-three/drei`, `maath`, `ogl`
+- **Styling:** Tailwind CSS v4
+- **Animation:** Framer Motion, `react-tilt`
+- **Timeline:** `react-vertical-timeline-component`
+- **Contact:** `@emailjs/browser`
+- **Deployment:** GitHub Pages (`gh-pages`)
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18+ recommended)
+- npm
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/StormYearr/StormYearr.github.io.git](https://github.com/StormYearr/StormYearr.github.io.git)
+   cd StormYearr.github.io
